@@ -1,4 +1,4 @@
-# PULSE developer handbook
+# owl, the PULSE developer handbook
 
 The developer documentation for [`@thepulseapi/sdk`](https://www.npmjs.com/package/@thepulseapi/sdk)
 and the PULSE Decision API, published at
@@ -21,10 +21,11 @@ touches a storefront.
 
 Two figures from our own measurements, each with the dataset it came from:
 
-- On a **216-product laptop shelf**, 94 products remain indistinguishable after every question a
-  shopper could answer, because the attributes that would separate them are recorded nowhere.
-- Across a **2,176-product catalogue**, 52.6% of recorded attribute values duplicate what the
-  product photograph already shows.
+- On a **216-product test shelf we built** (156 generated laptop listings and 60 real marketplace
+  listings, 47 of them accessories and software), 94 products remain indistinguishable after every
+  question a shopper could answer. The 94 includes those 47, which no laptop question can separate.
+- Across our **2,176-product demonstration catalogue**, 52.6% of recorded attribute values duplicate
+  what the product photograph already shows.
 
 **We publish no conversion or revenue uplift figure.** We have run no live revenue experiment, so
 we quote none, and any percentage attributed to us did not come from us.
@@ -99,7 +100,7 @@ only becomes valid after the first deploy would fail it. Make it a link once the
 
 `public/CNAME` is what claims that domain on each deploy. GitHub Actions deployments do not
 remember a custom domain set only in the repository settings, so removing that file would send
-the site back to `mypulseapi.github.io/handbook` on the next push.
+the site back to `mypulseapi.github.io/owl` on the next push.
 
 The workflow was adapted from GitHub's Next.js starter, which detects only yarn and npm and falls
 back to `npm ci`. This repo uses pnpm, so pnpm is installed explicitly before `setup-node`,
